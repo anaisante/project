@@ -1,0 +1,16 @@
+p{
+    font-size:large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    text-indent: 20px;
+    text-transform: lowercase;
+    letter-spacing: 10px;
+    line-height: 150px;
+    margin:5px, -3px, 0px, 10px;
+    color:rgb(123, 83, 108);
+}
+
+dev#test{
+    width:50%;
+    height:500px; 
+}
